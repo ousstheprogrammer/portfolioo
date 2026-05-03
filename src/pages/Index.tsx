@@ -13,6 +13,7 @@ const Index = () => {
   return (
     <main className="min-h-screen">
       <CustomCursor />
+      <ScrollProgress />
       <Navbar />
       <Hero />
       <About />
