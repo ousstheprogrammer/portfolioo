@@ -1,5 +1,6 @@
 import { Navbar } from "@/components/portfolio/Navbar";
 import { CustomCursor } from "@/components/portfolio/CustomCursor";
+import { ScrollProgress } from "@/components/portfolio/ScrollProgress";
 import { Hero } from "@/components/portfolio/Hero";
 import { About } from "@/components/portfolio/About";
 import { Skills } from "@/components/portfolio/Skills";
@@ -12,6 +13,7 @@ const Index = () => {
   return (
     <main className="min-h-screen">
       <CustomCursor />
+      <ScrollProgress />
       <Navbar />
       <Hero />
       <About />
