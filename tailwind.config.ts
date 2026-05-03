@@ -13,6 +13,7 @@ export default {
       },
     },
     extend: {
+      fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'], pixel: ['"Press Start 2P"', 'monospace'] },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
