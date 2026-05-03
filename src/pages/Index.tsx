@@ -11,6 +11,7 @@ import { Contact } from "@/components/portfolio/Contact";
 const Index = () => {
   return (
     <main className="min-h-screen">
+      <CustomCursor />
       <Navbar />
       <Hero />
       <About />
