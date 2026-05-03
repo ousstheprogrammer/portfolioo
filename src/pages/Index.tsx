@@ -1,4 +1,5 @@
 import { Navbar } from "@/components/portfolio/Navbar";
+import { CustomCursor } from "@/components/portfolio/CustomCursor";
 import { Hero } from "@/components/portfolio/Hero";
 import { About } from "@/components/portfolio/About";
 import { Skills } from "@/components/portfolio/Skills";
