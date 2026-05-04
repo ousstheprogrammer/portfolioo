@@ -1,3 +1,3 @@
-# Welcome to your Lovable project
+# Oussama Zouini — AI & ML Engineering Portfolio
 
-TODO: Document your project here
+A modern portfolio showcasing AI & Machine Learning engineering projects, skills, and experience. Built with React, TypeScript, TailwindCSS, and Vite.
